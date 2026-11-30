@@ -1,0 +1,88 @@
+<html>
+<head>
+    <title>HTML Tag Demonstration</title>
+</head>
+
+<body background="D:\MyFiles\Downloads\Untitled.png">
+
+<font color="black" face="Arial" size="4">
+
+<marquee>
+    <h2>HTML Tag Demonstration</h2>
+</marquee>
+
+<h3>Link</h3>
+<a href="https://www.google.com">Google</a>
+
+<h3>Audio</h3>
+<audio controls>
+    <source src="D:\MyFiles\Downloads\sample-3s.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+</audio>
+
+<h3>Video</h3>
+<video width="320" height="240" controls>
+    <source src="D:\MyFiles\Downloads\sample-5s-360p.mp4">
+    Your browser does not support video.
+</video>
+
+<h3>Ordered List</h3>
+<ol>
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Orange</li>
+</ol>
+
+<h3>Unordered List</h3>
+<ul>
+    <li>Cricket</li>
+    <li>Football</li>
+    <li>Hockey</li>
+</ul>
+
+<br><br>
+
+<center>
+    <img src="D:\MyFiles\Downloads\images.jpg" width="300" height="200" alt="Flower">
+</center>
+
+<br><br>
+
+<p>
+Hibiscus: Large, showy blossoms in shades like red, pink, yellow, and orange.
+</p>
+
+<br><br>
+
+<b>
+Hibiscus: Large, showy blossoms in shades like red, pink, yellow, and orange.
+</b>
+
+<br><br>
+
+<strong>
+Hibiscus: Large, showy blossoms in shades like red, pink, yellow, and orange.</strong>
+
+<br><br>
+
+<i>
+Hibiscus: Large, showy blossoms in shades like red, pink, yellow, and orange.<br><br>
+
+<em>
+Hibiscus: Large, showy blossoms in shades like red, pink, yellow, and orange.</em>
+
+<br><br>
+
+<u>
+Hibiscus: Large, showy blossoms in shades like red, pink, yellow, and orange.
+</u>
+
+<br><br>
+
+<mark>
+Hibiscus: Large, showy blossoms in shades like red, pink, yellow, and orange.</mark>
+
+</font>
+
+</body>
+</html>
