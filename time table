@@ -1,0 +1,83 @@
+<html>
+<head>
+<title>Class Time Table</title>
+</head>
+<body>
+
+<center>
+<h2> Time Table</h2>
+
+<table border="2" cellpadding="10" cellspacing="10"
+bordercolor="#2F3A94"
+style="text-align:center;">
+
+<tr bgcolor="#F0E86E">
+<th>D/O</th>
+<th>1</th>
+<th>2</th>
+<td rowspan="7"
+style="text-align:center;">
+BREAK - 2:30 to 2:50
+</td>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+
+<tr>
+<th>I</th>
+<td colspan="2" bgcolor="#B3E5FC">CN</td>
+<td bgcolor="#C8E6C9">DM</td>
+<td bgcolor="#FFE0B2">DBMS</td>
+<td bgcolor="#E1BEE7">FSWD</td>
+</tr>
+
+<tr>
+<th>II</th>
+<td bgcolor="#C8E6C9">DM</td>
+<td bgcolor="#FFE0B2">DBMS</td>
+<td bgcolor="#B3E5FC">CN</td>
+<td bgcolor="#FFF9C4">Cyber Security</td>
+<td bgcolor="#E1BEE7">FSWD</td>
+</tr>
+
+<tr>
+<th>III</th>
+<td bgcolor="#E1BEE7">FSWD</td>
+<td bgcolor="#B3E5FC">CN</td>
+<td colspan="3" bgcolor="#D1C4E9">
+Cyber Security Lab - Lab 11
+</td>
+</tr>
+
+<tr>
+<th>IV</th>
+<td colspan="2" bgcolor="#C8E6C9">DM</td>
+<td bgcolor="#FFE0B2">DBMS</td>
+<td bgcolor="#FFF9C4">Cyber Security</td>
+<td bgcolor="#B3E5FC">CN</td>
+</tr>
+
+<tr>
+<th>V</th>
+<td bgcolor="#B3E5FC">CN</td>
+<td bgcolor="#E1BEE7">FSWD</td>
+<td bgcolor="#C8E6C9">DM</td>
+<td colspan="2" bgcolor="#FFE0B2">
+DBMS Lab - Lab 11
+</td>
+</tr>
+
+<tr>
+<th>VI</th>
+<td colspan="2" bgcolor="#E1BEE7">FSWD Lab - Lab 11</td>
+<td bgcolor="#FFF9C4">Cyber Security</td>
+<td bgcolor="#B3E5FC">CN</td>
+<td bgcolor="#FFE0B2">DBMS</td>
+</tr>
+
+</table>
+</center>
+
+</body>
+</html>
