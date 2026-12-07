@@ -1,0 +1,148 @@
+
+
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+<h2>STUDENT REGISTRATION FORM</h2>
+
+<form action="post" enctype="multipart/form-data">
+
+    <h4>Personal Information</h4>
+
+    <table>
+        <tr>
+            <td>First Name:</td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>Last Name:</td>
+            <td><input type="text"></td>
+        </tr>
+
+        <tr>
+            <td>Email Address:</td>
+            <td><input type="email" ></td>
+        </tr>
+
+        <tr>
+            <td>Phone Number:</td>
+            <td><input type="tel" ></td>
+        </tr>
+
+        <tr>
+            <td>Date of Birth:</td>
+            <td><input type="date"></td>
+        </tr>
+
+        <tr>
+            <td>Gender:</td>
+            <td>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+              
+            </td>
+        </tr>
+
+        <tr>
+            <td>Address:</td>
+            <td>
+                <textarea name="address" rows="3" cols="45"></textarea>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    Courses Interested in:<br>
+
+    <input type="checkbox" name="course" value="Computer Science">
+    Computer Science<br>
+
+    <input type="checkbox" name="course" value="Information Technology">
+    Information Technology<br>
+
+    <input type="checkbox" name="course" value="Data Science">
+    Data Science<br>
+
+    <input type="checkbox" name="course" value="Artificial Intelligence">
+    Artificial Intelligence<br>
+
+    <input type="checkbox" name="course" value="Cyber Security">
+    Cyber Security<br>
+
+   
+
+    <br><br>
+
+    Year of Study:<br>
+
+    <input type="radio" name="year" > 1st Year<br>
+    <input type="radio" name="year" > 2nd Year<br>
+    <input type="radio" name="year" > 3rd Year<br>
+    <input type="radio" name="year" > 4th Year<br>
+
+    <br>
+
+    Department:
+    <select name="department">
+        <option value="">-- Select Department --</option>
+        <option value="CSE">Computer Science</option>
+        <option value="IT">Information Technology</option>
+        <option value="ECE">Electronics</option>
+        <option value="EEE">Electrical</option>
+        <option value="MECH">Mechanical</option>
+    </select>
+
+    <br><br>
+
+    Upload Photo:
+    <input type="file" name="photo" accept=".jpg,.jpeg,.png">
+    <br>
+ 
+    <br><br>
+
+    <h4>Account Information</h4>
+
+    <table>
+        <tr>
+            <td>Username:</td>
+            <td><input type="text" ></td>
+        </tr>
+
+        <tr>
+            <td>Password:</td>
+            <td><input type="password" ></td>
+        </tr>
+
+        <tr>
+            <td>Confirm Password:</td>
+            <td><input type="password" ></td>
+        </tr>
+    </table>
+
+    <br>
+
+    <input type="checkbox" name="terms" required>
+    I agree to the
+    <a href="#">Terms and Conditions</a> and
+    <a href="#">Privacy Policy</a>.
+
+    <br><br>
+
+    <input type="submit" value="Submit Registration">
+    <input type="reset" value="Reset Form">
+    <input type="button" value="Custom Button">
+
+    <br><br>
+
+    Already have an account?
+    <a href="#">Login here</a>
+
+</form>
+
+</body>
+</html>
