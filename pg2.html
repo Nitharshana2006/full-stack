@@ -1,360 +1,86 @@
-
-<!DOCTYPE html>
 <html>
 <head>
 <title>Student Registration Form</title>
-
-<style>
-body {
-    font-family: "Times New Roman", serif;
-    margin: 15px;
-    background-color: white;
-}
-
-.header {
-    background-color: #b9e0f7;
-    text-align: center;
-    padding: 10px;
-    position: relative;
-}
-
-.header h1 {
-    color: darkred;
-    font-size: 32px;
-    margin: 0;
-}
-
-.header p {
-    color: green;
-    font-size: 22px;
-    font-style: italic;
-    margin: 8px;
-}
-
-.flower {
-    position: absolute;
-    top: 15px;
-    font-size: 40px;
-}
-
-.left {
-    left: 20px;
-}
-
-.right {
-    right: 20px;
-}
-
-h3 {
-    font-size: 15px;
-    text-decoration: underline;
-}
-
-.personal {
-    color: darkblue;
-}
-
-.education {
-    color: purple;
-}
-
-.account {
-    color: darkgreen;
-}
-
-.upload {
-    color: darkred;
-}
-
-table {
-    width: 100%;
-    border-collapse: separate;
-    border-spacing: 0 7px;
-}
-
-td {
-    padding: 3px 0;
-    font-size: 14px;
-}
-
-.label {
-    width: 150px;
-    font-weight: bold;
-}
-
-.colon {
-    width: 15px;
-    font-weight: bold;
-}
-
-input[type="text"],
-input[type="email"],
-input[type="tel"],
-input[type="password"] {
-    width: 175px;
-    height: 15px;
-}
-
-textarea {
-    width: 440px;
-    height: 60px;
-}
-
-hr {
-    border: 0;
-    border-top: 1px solid gray;
-    margin: 12px 0;
-}
-
-.buttons {
-    text-align: center;
-    padding: 12px;
-}
-
-.buttons input {
-    padding: 5px 12px;
-    margin: 0 10px;
-}
-
-.custom {
-    background-color: pink;
-    border: 1px solid gray;
-}
-
-.login {
-    text-align: center;
-    margin-top: 5px;
-    font-size: 14px;
-}
-
-</style>
 </head>
-
 <body>
-
-<form action="#" method="post" enctype="multipart/form-data">
-
-<!-- HEADER -->
-
-<div class="header">
-
-    <span class="flower left">🌸</span>
-
-    <h1>STUDENT REGISTRATION FORM</h1>
-
-    <p>Create your account and join with us!</p>
-
-    <span class="flower right">🌸</span>
-
-</div>
-
-<!-- 1. PERSONAL INFORMATION -->
-
-<h3 class="personal">1. Personal Information</h3>
-
-<table>
-
-<tr>
-<td class="label">Full Name</td>
-<td class="colon">:</td>
-<td><input type="text" name="fullname"></td>
-</tr>
-
-<tr>
-<td class="label">Email Address</td>
-<td class="colon">:</td>
-<td><input type="email" name="email"></td>
-</tr>
-
-<tr>
-<td class="label">Mobile Number</td>
-<td class="colon">:</td>
-<td><input type="tel" name="mobile"></td>
-</tr>
-
-<tr>
-<td class="label">Date of Birth</td>
-<td class="colon">:</td>
-<td><input type="date" name="dob"></td>
-</tr>
-
-<tr>
-<td class="label">Gender</td>
-<td class="colon">:</td>
-<td>
-<input type="radio" name="gender" value="Male"> Male
-<input type="radio" name="gender" value="Female"> Female
-<input type="radio" name="gender" value="Other"> Other
-</td>
-</tr>
-
-<tr>
-<td class="label">Address</td>
-<td class="colon">:</td>
-<td>
-<textarea name="address"></textarea>
-</td>
-</tr>
-
-</table>
-
+<center>
+<h2>STUDENT REGISTRATION FORM</h2>
+<i>Create your account and join with us!</i>
+</center>
 <hr>
-
-<!-- 2. EDUCATION DETAILS -->
-
-<h3 class="education">2. Education Details</h3>
-
+<form>
+<h4>1. Personal Information</h4>
 <table>
-
-<tr>
-<td class="label">Courses Interested In</td>
-<td class="colon">:</td>
-<td>
-<input type="checkbox" name="course" value="BCA"> BCA
-&nbsp;
-<input type="checkbox" name="course" value="B.Sc CS"> B.Sc (CS)
-&nbsp;
-<input type="checkbox" name="course" value="B.Com"> B.Com
-&nbsp;
-<input type="checkbox" name="course" value="BBA"> BBA
-&nbsp;
-<input type="checkbox" name="course" value="Other"> Other
-<input type="text" name="othercourse" style="width:110px">
-</td>
-</tr>
-
-<tr>
-<td class="label">Year of Study</td>
-<td class="colon">:</td>
-<td>
-<input type="radio" name="year" value="1st Year"> 1st Year
-&nbsp;
-<input type="radio" name="year" value="2nd Year"> 2nd Year
-&nbsp;
-<input type="radio" name="year" value="3rd Year"> 3rd Year
-&nbsp;
-<input type="radio" name="year" value="Final Year"> Final Year
-</td>
-</tr>
-
-<tr>
-<td class="label">Department</td>
-<td class="colon">:</td>
-<td>
-<select name="department" style="width:180px">
-<option value="">-- Select Department --</option>
+<tr><td>Full Name</td><td>:</td><td><input type="text"></td></tr><br>
+<tr><td>Email Address</td><td>:</td><td><input type="email"></td></tr><br>
+<tr><td>Mobile Number</td><td>:</td><td><input type="tel"></td></tr><br>
+<tr><td>Date of Birth</td><td>:</td><td><input type="date"></td></tr><br>
+<tr><td>Gender</td><td>:</td><td><br>
+<br><input type="radio" name="g">Male
+<br><input type="radio" name="g">Female
+<br><input type="radio" name="g">Other
+</td></tr><br>
+<tr><td>Address</td><td>:</td><td><textarea rows="3" cols="35"></textarea></td></tr>
+</table><br>
+<hr>
+<h4>2. Education Details</h4>
+Courses Interested In :
+<br>
+<input type="checkbox">BCA
+<br>
+<input type="checkbox">B.Sc (CS)
+<br>
+<input type="checkbox">B.Com
+<br><input type="checkbox">BBA
+<br><input type="checkbox">Other
+<br><br>
+Year of Study :
+<br>
+<input type="radio" name="y">1st Year
+<br>
+<input type="radio" name="y">2nd Year
+<br>
+<input type="radio" name="y">3rd Year
+<br>
+<input type="radio" name="y">Final Year
+<br><br>
+Department :
+<select>
+<option>Select Department</option><br>
 <option>Computer Science</option>
-<option>Information Technology</option>
-<option>Commerce</option>
-<option>Mathematics</option>
-<option>Business Administration</option>
+<br><option>Commerce</option>
 </select>
-</td>
-</tr>
-
-</table>
-
 <hr>
-
-<!-- 3. ACCOUNT INFORMATION -->
-
-<h3 class="account">3. Account Information</h3>
-
+<h4>3. Account Information</h4>
 <table>
-
-<tr>
-<td class="label">Username</td>
-<td class="colon">:</td>
-<td><input type="text" name="username"></td>
-</tr>
-
-<tr>
-<td class="label">Password</td>
-<td class="colon">:</td>
-<td><input type="password" name="password"></td>
-</tr>
-
-<tr>
-<td class="label">Confirm Password</td>
-<td class="colon">:</td>
-<td><input type="password" name="confirm"></td>
-</tr>
-
+<tr><td>Username</td><td>:</td><td><input type="text"></td></tr>
+<br><tr><td>Password</td><td>:</td><td><input type="password"></td></tr>
+<br><tr><td>Confirm Password</td><td>:</td><td><input type="password"></td></tr>
 </table>
-
 <hr>
-
-<!-- 4. UPLOAD AND OTHER DETAILS -->
-
-<h3 class="upload">4. Upload & Other Details</h3>
-
-<table>
-
-<tr>
-<td class="label" style="font-weight:normal">
-Upload Photo
-</td>
-<td class="colon">:</td>
-<td>
-<input type="file" name="photo"
-accept=".jpg,.jpeg,.png">
-</td>
-</tr>
-
-<tr>
-<td class="label" style="font-weight:normal">
-How did you know about us?
-</td>
-<td class="colon">:</td>
-<td>
-<select name="source" style="width:210px">
-<option value="">-- Select Option --</option>
+<h4>4. Upload & Other Details</h4>
+Upload Photo : <input type="file">
+<br><br>
+How did you know about us? :
+<select>
+<option>Select Option</option>
 <option>Friends</option>
+<option>Internet</option>
 <option>Social Media</option>
-<option>Newspaper</option>
-<option>Website</option>
-<option>Advertisement</option>
 </select>
-</td>
-</tr>
-
-<tr>
-<td class="label" style="font-weight:normal">
-Additional Comments
-</td>
-<td class="colon">:</td>
-<td>
-<textarea name="comments"></textarea>
-</td>
-</tr>
-
-</table>
-
+<br><br>
+Additional Comments :
+<br>
+<textarea rows="3" cols="35"></textarea>
 <hr>
-
-<!-- BUTTONS -->
-
-<div class="buttons">
-
+<center>
+<br>
 <input type="submit" value="Submit Registration">
-
-<input type="reset" value="Reset Form">
-
-<input type="button" value="Custom Button"
-class="custom">
-
-</div>
-
-<!-- LOGIN -->
-
-<div class="login">
-
-Already have an account?
-Click here to <a href="#">Login</a>
-
-</div>
-
+<br><input type="reset" value="Reset Form">
+<input type="button" value="Custom Button">
+<br><br>
+Already have an account? Click here to <a href=https://www.psgrkcw.ac.in/>Login</a>
+</center>
 </form>
-
 </body>
 </html>
